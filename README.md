@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:a8edea&height=200&section=header&text=Data%20Analyst&desc=Games%20×%20Commerce&fontSize=45&fontColor=ffffff&fontAlignY=35&descAlignY=55" width="100%"/>
 
 ## Hi, there 👋
-- 📊 **게임과 커머스를 좋아하는 데이터 분석가** ○○○입니다!
+- 📊 **게임과 커머스를 좋아하는 데이터 분석가** 양수영입니다!
 - 🎮 유저 행동과 플레이 데이터에서 인사이트를 찾는 걸 좋아합니다
 - 🛒 구매 퍼널, 리텐션, LTV처럼 숫자가 매출로 이어지는 과정에 관심이 많아요
 - 🔥 데이터로 "왜?"에 답하는 사람이 되기 위해 꾸준히 공부하고 있습니다
