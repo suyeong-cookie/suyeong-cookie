@@ -36,7 +36,7 @@
 
 ## 📫 Contact
 [![Naver Mail](https://img.shields.io/badge/Naver%20Mail-03C75A?style=flat-square&logo=naver&logoColor=white)](mailto:didtndud2000@naver.com)
-[![Yonsei Mail](https://img.shields.io/badge/Yonsei%20Mail-003876?style=flat-square&logoColor=white)](mailto:suyeong_cookie@yonsei.ac.kr)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:suyeong_cookie@yonsei.ac.kr)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discordapp.com/users/1180609511048888432)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a8edea,100:667eea&height=120&section=footer" width="100%"/>
