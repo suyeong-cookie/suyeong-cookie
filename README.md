@@ -28,13 +28,19 @@
 <br>
 [![Skills](https://skillicons.dev/icons?i=python,r,mysql,postgres,sqlite&perline=8)](https://skillicons.dev)
 
-**Data Analysis & ML**
-<br>
-[![ML](https://skillicons.dev/icons?i=sklearn&perline=8)](https://skillicons.dev)
+**Data Analysis**
 <br>
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+**ML · Deep Learning · Computer Vision**
+<br>
+[![ML](https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,opencv&perline=8)](https://skillicons.dev)
+<br>
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=yolo&logoColor=white)
 
 **BI & Analytics**
 <br>
@@ -42,6 +48,8 @@
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Google Analytics](https://img.shields.io/badge/Google%20Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
+![Apache Superset](https://img.shields.io/badge/Apache%20Superset-20A6C9?style=flat-square&logo=apachesuperset&logoColor=white)
+![Amplitude](https://img.shields.io/badge/Amplitude-1E61F0?style=flat-square&logoColor=white)
 
 **Web & Visualization**
 <br>
