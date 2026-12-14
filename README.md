@@ -14,25 +14,46 @@
 | 서버 · 랭킹 데이터 분석 | A/B 테스트 · 추천 |
 
 ## 📁 Projects
-- ❄️ [WhiteOutSurvival_State_Stats](https://github.com/아이디/WhiteOutSurvival_State_Stats)
-  화이트아웃 서바이벌 서버 비교 대시보드: API 수집 → 자동 갱신 → 시각화
+- ❄️ [화이트아웃 왕국 현황](https://suyeong-cookie.github.io/WhiteOutSurvival_User_Status/) · [코드](https://github.com/suyeong-cookie/WhiteOutSurvival_User_Status)
+  화이트아웃 서바이벌 서버 4,000개 대시보드: API 수집 → 매시간 자동 갱신 → 시각화 → SQL 가설 검증
+  <br>
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+  ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+  ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+  ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
 
 ## 🛠 Stacks
 **Language & DB**
 <br>
-[![Skills](https://skillicons.dev/icons?i=python,r,mysql,postgres,sklearn&perline=8)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=python,r,mysql,postgres,sqlite&perline=8)](https://skillicons.dev)
 
-**Analysis & BI**
+**Data Analysis & ML**
+<br>
+[![ML](https://skillicons.dev/icons?i=sklearn&perline=8)](https://skillicons.dev)
 <br>
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+**BI & Analytics**
+<br>
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Google Analytics](https://img.shields.io/badge/Google%20Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
 
+**Web & Visualization**
+<br>
+[![Web](https://skillicons.dev/icons?i=html,css,js&perline=8)](https://skillicons.dev)
+
+**Automation & Deploy**
+<br>
+[![Deploy](https://skillicons.dev/icons?i=githubactions,cloudflare,workers&perline=8)](https://skillicons.dev)
+
 **Tools**
 <br>
-[![Tools](https://skillicons.dev/icons?i=github,githubactions,vscode,notion&perline=8)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,notion&perline=8)](https://skillicons.dev)
 
 ## 📫 Contact
 [![Naver Mail](https://img.shields.io/badge/Naver%20Mail-03C75A?style=flat-square&logo=naver&logoColor=white)](mailto:didtndud2000@naver.com)
