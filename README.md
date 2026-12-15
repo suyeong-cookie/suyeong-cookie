@@ -23,6 +23,14 @@
   ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
   ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
 
+- 🔔 [화이트아웃 왕국 알림 봇](https://github.com/suyeong-cookie/WhiteOutSurvival_Discord_Bot) · [디스코드에 초대](https://discord.com/oauth2/authorize?client_id=1582252126254534668&scope=bot+applications.commands&permissions=19456)
+  왕국 현황 데이터로 만든 디스코드 봇: 유저 이동, 전투력 급상승, 곰 사냥, SvS 상대를 16개 언어로 알림
+
+  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+  ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
+  ![Discord](https://img.shields.io/badge/Discord%20API-5865F2?style=flat-square&logo=discord&logoColor=white)
+  ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
 ## 🛠 Stacks
 **Language & DB**
 <br>
